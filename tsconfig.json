@@ -1,0 +1,47 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "noErrorTruncation": true,
+    "incremental": true,
+    "tsBuildInfoFile": ".tsbuildinfo",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true, // needed because of some stupid problem with vitest
+    "paths": {
+      "wasm-to-typescript-types": [
+        "./packages/wasm-to-typescript-types/index.d.ts",
+      ],
+      "conformance-tests/*": [
+        "./packages/conformance-tests/*",
+      ],
+      "ts-type-math": [
+        "./packages/ts-type-math/index.d.ts",
+      ],
+      "playground/*": [
+        "./packages/playground/*",
+      ],
+    }
+  },
+  "exclude": [
+    //
+    //
+    "packages/playground/doom/*",
+    "packages/playground/add/*",
+    "packages/playground/conway-stateless/*", // this can always be off because the file has no dependencies
+    "packages/playground/conway-stateful/*", // this can always be off because the file has no dependencies
+    "packages/playground/evaluate/results/result-*",
+    "packages/playground/evaluate/stats/*",
+    "packages/playground/evaluate/start.ts",
+    "packages/playground/evaluate/restart/*",
+    //
+    // "packages/conformance-tests/from-c/*",
+    // "packages/conformance-tests/from-wat/*",
+    // "packages/conformance-tests/from-wat-single/single-i32*",
+    // "packages/conformance-tests/from-wat-single/single-i64*",
+    // "packages/ts-type-math/tests",
+    //
+  ]
+}

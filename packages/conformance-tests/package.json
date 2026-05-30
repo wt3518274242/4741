@@ -1,0 +1,10 @@
+{
+  "name": "conformance-tests",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:create-new": "./create-new.sh"
+  }
+}

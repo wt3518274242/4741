@@ -1,0 +1,180 @@
+Module {
+    span: Span {
+        offset: 179,
+    },
+    id: None,
+    name: None,
+    kind: Text(
+        [
+            Func(
+                Func {
+                    span: Span {
+                        offset: 326,
+                    },
+                    id: Some(
+                        "if",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [],
+                    },
+                    kind: Inline {
+                        locals: [],
+                        expression: Expression {
+                            instrs: [
+                                LocalGet(
+                                    Id(
+                                        "n",
+                                    ),
+                                ),
+                                LocalGet(
+                                    Id(
+                                        "control",
+                                    ),
+                                ),
+                                I32Const(
+                                    0,
+                                ),
+                                I32GeS,
+                                If(
+                                    BlockType {
+                                        label: None,
+                                        label_name: None,
+                                        ty: TypeUse {
+                                            index: None,
+                                            inline: Some(
+                                                FunctionType {
+                                                    params: [],
+                                                    results: [
+                                                        I32,
+                                                    ],
+                                                },
+                                            ),
+                                        },
+                                    },
+                                ),
+                                I32Const(
+                                    1,
+                                ),
+                                Else(
+                                    None,
+                                ),
+                                I32Const(
+                                    -1,
+                                ),
+                                End(
+                                    None,
+                                ),
+                                I32Add,
+                            ],
+                        },
+                    },
+                    ty: TypeUse {
+                        index: None,
+                        inline: Some(
+                            FunctionType {
+                                params: [
+                                    (
+                                        Some(
+                                            "n",
+                                        ),
+                                        None,
+                                        I32,
+                                    ),
+                                    (
+                                        Some(
+                                            "control",
+                                        ),
+                                        None,
+                                        I32,
+                                    ),
+                                ],
+                                results: [
+                                    I32,
+                                ],
+                            },
+                        ),
+                    },
+                },
+            ),
+            Func(
+                Func {
+                    span: Span {
+                        offset: 757,
+                    },
+                    id: Some(
+                        "entry",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "entry",
+                        ],
+                    },
+                    kind: Inline {
+                        locals: [],
+                        expression: Expression {
+                            instrs: [
+                                LocalGet(
+                                    Id(
+                                        "a",
+                                    ),
+                                ),
+                                LocalGet(
+                                    Id(
+                                        "b",
+                                    ),
+                                ),
+                                Call(
+                                    Id(
+                                        "if",
+                                    ),
+                                ),
+                            ],
+                        },
+                    },
+                    ty: TypeUse {
+                        index: None,
+                        inline: Some(
+                            FunctionType {
+                                params: [
+                                    (
+                                        Some(
+                                            "a",
+                                        ),
+                                        None,
+                                        I32,
+                                    ),
+                                    (
+                                        Some(
+                                            "b",
+                                        ),
+                                        None,
+                                        I32,
+                                    ),
+                                ],
+                                results: [
+                                    I32,
+                                ],
+                            },
+                        ),
+                    },
+                },
+            ),
+        ],
+    ),
+}
+
+
+
+
+{
+    "LocalGet": 4,
+    "I32Const": 3,
+    "I32GeS": 1,
+    "If": 1,
+    "Else": 1,
+    "End": 1,
+    "I32Add": 1,
+    "Call": 1,
+}

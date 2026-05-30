@@ -1,0 +1,580 @@
+Module {
+    span: Span {
+        offset: 1,
+    },
+    id: None,
+    name: None,
+    kind: Text(
+        [
+            Type(
+                Type {
+                    span: Span {
+                        offset: 11,
+                    },
+                    id: Some(
+                        "t0",
+                    ),
+                    name: None,
+                    def: Func(
+                        FunctionType {
+                            params: [
+                                (
+                                    None,
+                                    None,
+                                    I32,
+                                ),
+                            ],
+                            results: [
+                                I32,
+                            ],
+                        },
+                    ),
+                    parent: None,
+                    final_type: None,
+                },
+            ),
+            Type(
+                Type {
+                    span: Span {
+                        offset: 56,
+                    },
+                    id: Some(
+                        "t1",
+                    ),
+                    name: None,
+                    def: Func(
+                        FunctionType {
+                            params: [],
+                            results: [],
+                        },
+                    ),
+                    parent: None,
+                    final_type: None,
+                },
+            ),
+            Func(
+                Func {
+                    span: Span {
+                        offset: 76,
+                    },
+                    id: Some(
+                        "__wasm_call_ctors",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__wasm_call_ctors",
+                        ],
+                    },
+                    kind: Inline {
+                        locals: [],
+                        expression: Expression {
+                            instrs: [
+                                Nop,
+                            ],
+                        },
+                    },
+                    ty: TypeUse {
+                        index: Some(
+                            Id(
+                                "t1",
+                            ),
+                        ),
+                        inline: None,
+                    },
+                },
+            ),
+            Func(
+                Func {
+                    span: Span {
+                        offset: 154,
+                    },
+                    id: Some(
+                        "toupper",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "toupper",
+                        ],
+                    },
+                    kind: Inline {
+                        locals: [],
+                        expression: Expression {
+                            instrs: [
+                                LocalGet(
+                                    Id(
+                                        "p0",
+                                    ),
+                                ),
+                                I32Const(
+                                    32,
+                                ),
+                                I32Sub,
+                                LocalGet(
+                                    Id(
+                                        "p0",
+                                    ),
+                                ),
+                                LocalGet(
+                                    Id(
+                                        "p0",
+                                    ),
+                                ),
+                                I32Const(
+                                    97,
+                                ),
+                                I32Sub,
+                                I32Const(
+                                    26,
+                                ),
+                                I32LtU,
+                                Select(
+                                    SelectTypes {
+                                        tys: None,
+                                    },
+                                ),
+                            ],
+                        },
+                    },
+                    ty: TypeUse {
+                        index: Some(
+                            Id(
+                                "t0",
+                            ),
+                        ),
+                        inline: Some(
+                            FunctionType {
+                                params: [
+                                    (
+                                        Some(
+                                            "p0",
+                                        ),
+                                        None,
+                                        I32,
+                                    ),
+                                ],
+                                results: [
+                                    I32,
+                                ],
+                            },
+                        ),
+                    },
+                },
+            ),
+            Func(
+                Func {
+                    span: Span {
+                        offset: 438,
+                    },
+                    id: Some(
+                        "entry",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "entry",
+                        ],
+                    },
+                    kind: Inline {
+                        locals: [],
+                        expression: Expression {
+                            instrs: [
+                                I32Const(
+                                    1024,
+                                ),
+                                LocalGet(
+                                    Id(
+                                        "p0",
+                                    ),
+                                ),
+                                I32Const(
+                                    32,
+                                ),
+                                I32Sub,
+                                LocalGet(
+                                    Id(
+                                        "p0",
+                                    ),
+                                ),
+                                LocalGet(
+                                    Id(
+                                        "p0",
+                                    ),
+                                ),
+                                I32Const(
+                                    97,
+                                ),
+                                I32Sub,
+                                I32Const(
+                                    26,
+                                ),
+                                I32LtU,
+                                Select(
+                                    SelectTypes {
+                                        tys: None,
+                                    },
+                                ),
+                                I32Store8(
+                                    MemArg {
+                                        align: 1,
+                                        offset: 0,
+                                        memory: Num(
+                                            0,
+                                            Span {
+                                                offset: 522,
+                                            },
+                                        ),
+                                    },
+                                ),
+                                I32Const(
+                                    1025,
+                                ),
+                                I32Const(
+                                    0,
+                                ),
+                                I32Store8(
+                                    MemArg {
+                                        align: 1,
+                                        offset: 0,
+                                        memory: Num(
+                                            0,
+                                            Span {
+                                                offset: 789,
+                                            },
+                                        ),
+                                    },
+                                ),
+                                I32Const(
+                                    1024,
+                                ),
+                            ],
+                        },
+                    },
+                    ty: TypeUse {
+                        index: Some(
+                            Id(
+                                "t0",
+                            ),
+                        ),
+                        inline: Some(
+                            FunctionType {
+                                params: [
+                                    (
+                                        Some(
+                                            "p0",
+                                        ),
+                                        None,
+                                        I32,
+                                    ),
+                                ],
+                                results: [
+                                    I32,
+                                ],
+                            },
+                        ),
+                    },
+                },
+            ),
+            Memory(
+                Memory {
+                    span: Span {
+                        offset: 859,
+                    },
+                    id: Some(
+                        "memory",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "memory",
+                        ],
+                    },
+                    kind: Normal(
+                        B32 {
+                            limits: Limits {
+                                min: 2,
+                                max: None,
+                            },
+                            shared: false,
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 898,
+                    },
+                    id: Some(
+                        "__dso_handle",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__dso_handle",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    1024,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 968,
+                    },
+                    id: Some(
+                        "__data_end",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__data_end",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    1026,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 1034,
+                    },
+                    id: Some(
+                        "__stack_low",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__stack_low",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    1040,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 1102,
+                    },
+                    id: Some(
+                        "__stack_high",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__stack_high",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    66576,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 1173,
+                    },
+                    id: Some(
+                        "__global_base",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__global_base",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    1024,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 1245,
+                    },
+                    id: Some(
+                        "__heap_base",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__heap_base",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    66576,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 1314,
+                    },
+                    id: Some(
+                        "__heap_end",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__heap_end",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    131072,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 1382,
+                    },
+                    id: Some(
+                        "__memory_base",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__memory_base",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    0,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+            Global(
+                Global {
+                    span: Span {
+                        offset: 1451,
+                    },
+                    id: Some(
+                        "__table_base",
+                    ),
+                    name: None,
+                    exports: InlineExport {
+                        names: [
+                            "__table_base",
+                        ],
+                    },
+                    ty: GlobalType {
+                        ty: I32,
+                        mutable: false,
+                    },
+                    kind: Inline(
+                        Expression {
+                            instrs: [
+                                I32Const(
+                                    1,
+                                ),
+                            ],
+                        },
+                    ),
+                },
+            ),
+        ],
+    ),
+}
+
+
+
+
+{
+    "I32Const": 10,
+    "LocalGet": 6,
+    "I32Sub": 4,
+    "I32LtU": 2,
+    "Select": 2,
+    "I32Store8": 2,
+    "Nop": 1,
+}

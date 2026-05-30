@@ -1,0 +1,10 @@
+{
+  "name": "wasm-to-typescript-types",
+  "type": "module",
+  "private": true,
+  "version": "0.0.0",
+  "types": "index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  }
+}

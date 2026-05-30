@@ -1,0 +1,18 @@
+{
+  // "files.associations": {
+  //   "emscripten.h": "c"
+  // },
+  "editor.rulers": [],
+  "C_Cpp.errorSquiggles": "disabled",
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "errorLens.excludePatterns": [
+    "**/david-blass-incredibleness.ts",
+    "**/package.json"
+  ],
+  "zenMode.showTabs": "none",
+  "files.associations": {
+    "doom dot ts": "plaintext"
+  },
+  "editor.hover.hidingDelay": 5000,
+  "biome.enabled": false,
+}
